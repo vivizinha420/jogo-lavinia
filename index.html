@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jogo da Memória</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="card">
+      <h1>🃏 𝕵𝖔𝖌𝖔 𝖉𝖆 𝕸𝖊𝖒𝖔́𝖗𝖎𝖆</h1>
+      <div class="row">
+        <div class="pill"><span>Movimentos:</span> <span id="moves">0</span></div>
+        <div class="pill"><span>⏱️</span> <span id="timer">60s</span></div>
+      </div>
+    </header>
+
+    <main class="card">
+      <section id="game" class="grid"></section>
+
+      <section class="footer">
+        <div class="row">
+          <button id="start" class="chip btn">▶️ Começar</button>
+          <button id="pause" class="chip btn" disabled>⏸️ Pausar</button>
+          <button id="restart" class="chip btn" disabled>🔁 Reiniciar</button>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
